@@ -38,13 +38,13 @@ data class User(val id: Int,
                 val lastName: String = "Suley",
                 var work: String? = null
 
-)
+)<br>
 
-val user1 = User(1, "ilmir1")
-val user2 = User(2, "ilmir2")
-val user3 = User(3, "ilmir3", "Nuri")
-val userStr = "{\"id\":1,\"name\":\"ilmir1\",\"lastName\":\"Suley\"}"
-val usersStr = "[{\"id\":1,\"name\":\"ilmir1\",\"lastName\":\"Suley\"},{\"id\":2,\"name\":\"ilmir2\",\"lastName\":\"Suley\"},{\"id\":3,\"name\":\"ilmir3\",\"lastName\":\"Nuri\"}]"
+val user1 = User(1, "ilmir1")<br>
+val user2 = User(2, "ilmir2")<br>
+val user3 = User(3, "ilmir3", "Nuri")<br>
+val userStr = "{\"id\":1,\"name\":\"ilmir1\",\"lastName\":\"Suley\"}"<br>
+val usersStr = "[{\"id\":1,\"name\":\"ilmir1\",\"lastName\":\"Suley\"},<br>{\"id\":2,\"name\":\"ilmir2\",\"lastName\":\"Suley\"},{\"id\":3,\"name\":\"ilmir3\",\"lastName\":\"Nuri\"}]"<br>
 
-var users = listOf<User>(user1, user2, user3)
+var users = listOf<User>(user1, user2, user3)<br>
 `
